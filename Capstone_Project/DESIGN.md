@@ -1,4 +1,5 @@
-<img width="562" height="634" alt="capstone drawio" src="https://github.com/user-attachments/assets/736cf190-9f0e-4ed4-a363-c8137f869638" />
+<img width="692" height="634" alt="capstone drawio (1)" src="https://github.com/user-attachments/assets/ad3cda7e-e2aa-4948-b3dc-e0ed375bf50e" />
+
 
 Java's PriorityQueue collection is useful for this problem because it can sort an class (like Patient) by their severity level.
 To do this, I need to create my own Comparator function to compare the patient's severity level, if both patients' severity levels are the same, we then compare their arrivalTimes.
