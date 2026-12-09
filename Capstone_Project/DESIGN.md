@@ -7,6 +7,6 @@ However, Java's PriorityQueue cannot automatically reorder the queue so I needed
 If a patient passes the aging rule, they will be added to the ArrayList, and inserted back to the queue with aged properties
 
 For my Big-O expectations:
-+ addPatients(): O(log n) -- upheap
++ addPatient(): O(log n) -- upheap
 + treatNextPatient(): O(log n) -- downheap
 + agingRule(): O(n) to scan all waiting patients from the queue, plus O(n log n) to remove and re-insert any aged patient into the queue
