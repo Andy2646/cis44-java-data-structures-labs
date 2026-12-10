@@ -1,4 +1,4 @@
-<img width="692" height="634" alt="capstone drawio (2)" src="https://github.com/user-attachments/assets/5581842f-aed0-4c2d-b218-50c621a103e0" />
+<img width="682" height="654" alt="capstone drawio (3)" src="https://github.com/user-attachments/assets/252d6883-8a7c-431a-98cd-721284212de4" />
 
 
 Java's PriorityQueue collection is useful for this problem because it can sort an class (like Patient) by their severity level.
