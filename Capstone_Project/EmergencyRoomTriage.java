@@ -25,7 +25,7 @@ public class EmergencyRoomTriage {
 
         // Check if we have a waiting patient
         if (next != null) {
-            System.out.printf("Treating: %s | Total Wait Time: %d minds%n", next.getName(), next.getArrivalTime());
+            System.out.printf("Treating: %s | Total Wait Time: %d minds%n", next.getName(), currentTime - next.getArrivalTime());
         }
         else {
             System.out.println("No patients waiting");
